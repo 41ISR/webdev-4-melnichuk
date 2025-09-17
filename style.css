@@ -35,10 +35,7 @@ h1 {
     background-clip: text;
 }
 
-.tracks-list {
-    list-style: none;
-}
-
+c
 .track-item {
     display: flex;
     align-items: center;
